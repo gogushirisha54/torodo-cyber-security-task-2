@@ -1,0 +1,142 @@
+finding_id,finding_type,rule_ref,system,account,person_id,evidence,severity,action
+F-001,POST_EXIT_ACTIVITY,AR-2,directory,aarti.deshpande,GCL-0181,Login at 2026-11-21 22:11 IST after exit.,Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+F-002,LEAVER_ENABLED,AR-1,directory,aarti.deshpande,GCL-0181,Enabled for leaver GCL-0181.,High,Disable within 1 working day.
+F-003,DORMANT,AR-5,directory,anita.kumbhar,GCL-0146,Dormant account 'anita.kumbhar'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-004,CONTRACTOR_EXPIRED,AR-3,directory,ext.seema.pujari,CTR-04,Enabled for expired contractor CTR-04.,High,Disable within 1 working day and tell the sponsor.
+F-005,LEAVER_ENABLED,AR-1,directory,harshad.shaikh,GCL-0182,Enabled for leaver GCL-0182.,High,Disable within 1 working day.
+F-006,DORMANT,AR-5,directory,lakshmi.mane,GCL-0177,Dormant account 'lakshmi.mane'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-007,DORMANT,AR-5,directory,pooja.deshpande,GCL-0108,Dormant account 'pooja.deshpande'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-008,DORMANT,AR-5,directory,rajesh.desai,GCL-0073,Dormant account 'rajesh.desai'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-009,DORMANT,AR-5,directory,sangeeta.more,GCL-0140,Dormant account 'sangeeta.more'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-010,UNREGISTERED_SERVICE,AR-7,directory,svc-gps-import,,Unregistered service account 'svc-gps-import'.,Medium,"Register with an owner within 5 working days, or disable. In finance, replace the shared login with named accounts."
+F-011,ORPHANED_OWNER,AR-8,directory,svc-kiosk-sync,GCL-0148,Owner 'GCL-0148' missing or left.,Medium,Assign a new owner within 5 working days.
+F-012,UNMATCHED_ACCOUNT,AR-6,directory,test.booking,,Unmatched account 'test.booking'.,High,Disable within 1 working day unless an owner is found and recorded.
+F-013,DORMANT,AR-5,directory,varsha.kamble,GCL-0091,Dormant account 'varsha.kamble'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-014,EXCESS_ROLE,AR-4,booking_console,vaishali.more@ghatpath.example,GCL-0179,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-015,EXCESS_ROLE,AR-4,booking_console,vikas.shirke@ghatpath.example,GCL-0044,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-016,EXCESS_ROLE,AR-4,booking_console,ext.sujata.hiremath@ghatpath.example,CTR-05,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-017,EXCESS_ROLE,AR-4,booking_console,anand.lokhande@ghatpathcoaches.example,GCL-0076,Excess roles: report_viewer.,Medium,Remove the extra roles within 5 working days.
+F-018,EXCESS_ROLE,AR-4,booking_console,akshay.lokhande@ghatpath.example,GCL-0201,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-019,EXCESS_ROLE,AR-4,booking_console,parag.bhosale@ghatpathcoaches.example,GCL-0101,"Excess roles: counter_supervisor, report_viewer.",Medium,Remove the extra roles within 5 working days.
+F-020,EXCESS_ROLE,AR-4,booking_console,ashwini.jagtap@ghatpath.example,GCL-0116,"Excess roles: agent, refund_approver, refund_initiator, report_viewer.",Medium,Remove the extra roles within 5 working days.
+F-021,EXCESS_ROLE,AR-4,booking_console,lakshmi.mane@ghatpath.example,GCL-0177,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-022,EXCESS_ROLE,AR-4,booking_console,ext.rekha.kamble@ghatpath.example,CTR-06,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-023,EXCESS_ROLE,AR-4,booking_console,ext.nandini.kamble@ghatpath.example,CTR-08,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-024,EXCESS_ROLE,AR-4,booking_console,rekha.lokhande@ghatpath.example,GCL-0132,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-025,EXCESS_ROLE,AR-4,booking_console,nikhil.magdum@ghatpath.example,GCL-0130,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-026,EXCESS_ROLE,AR-4,booking_console,aarti.kudalkar@ghatpath.example,GCL-0194,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-027,EXCESS_ROLE,AR-4,booking_console,varsha.kamble@ghatpath.example,GCL-0091,Excess roles: report_viewer.,Medium,Remove the extra roles within 5 working days.
+F-028,EXCESS_ROLE,AR-4,booking_console,pooja.deshpande@ghatpath.example,GCL-0108,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-029,EXCESS_ROLE,AR-4,booking_console,chetan.shinde@ghatpath.example,GCL-0191,"Excess roles: agent, counter_supervisor.",Medium,Remove the extra roles within 5 working days.
+F-030,EXCESS_ROLE,AR-4,booking_console,Amit.jadhav@ghatpath.example,GCL-0030,"Excess roles: report_viewer, route_planner.",Medium,Remove the extra roles within 5 working days.
+F-031,EXCESS_ROLE,AR-4,booking_console,lakshmi.shaikh@ghatpath.example,GCL-0004,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-032,EXCESS_ROLE,AR-4,booking_console,sandeep.powar@ghatpathcoaches.example,GCL-0144,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-033,EXCESS_ROLE,AR-4,booking_console,ajay.chavan@ghatpath.example,GCL-0086,"Excess roles: report_viewer, user_admin.",Medium,Remove the extra roles within 5 working days.
+F-034,EXCESS_ROLE,AR-4,booking_console,Meenal.chavan@ghatpath.example,GCL-0083,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-035,EXCESS_ROLE,AR-4,booking_console,rajesh.desai@ghatpath.example,GCL-0073,"Excess roles: agent, counter_supervisor.",Medium,Remove the extra roles within 5 working days.
+F-036,LEAVER_ENABLED,AR-1,booking_console,pallavi.hiremath@ghatpath.example,GCL-0049,Enabled for leaver GCL-0049.,High,Disable within 1 working day.
+F-037,EXCESS_ROLE,AR-4,booking_console,SARIKA.NAIK@GHATPATH.EXAMPLE,GCL-0160,"Excess roles: agent, counter_supervisor.",Medium,Remove the extra roles within 5 working days.
+F-038,EXCESS_ROLE,AR-4,booking_console,RAJESH.HEGDE@GHATPATH.EXAMPLE,GCL-0097,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-039,UNREGISTERED_SERVICE,AR-7,booking_console,relief.counter@ghatpath.example,,Unregistered shared account 'relief.counter@ghatpath.example'.,Medium,"Register with an owner within 5 working days, or disable. In finance, replace the shared login with named accounts."
+F-040,EXCESS_ROLE,AR-4,booking_console,vinayak.pujari@ghatpath.example,GCL-0133,"Excess roles: report_viewer, user_admin.",Medium,Remove the extra roles within 5 working days.
+F-041,EXCESS_ROLE,AR-4,booking_console,sarika.shinde@ghatpathcoaches.example,GCL-0089,"Excess roles: agent, counter_supervisor.",Medium,Remove the extra roles within 5 working days.
+F-042,EXCESS_ROLE,AR-4,booking_console,KOMAL.POWAR@GHATPATH.EXAMPLE,GCL-0080,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-043,EXCESS_ROLE,AR-4,booking_console,archana.mulla@ghatpath.example,GCL-0082,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-044,EXCESS_ROLE,AR-4,booking_console,ajay.joshi@ghatpath.example,GCL-0207,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-045,EXCESS_ROLE,AR-4,booking_console,rajesh.pujari@ghatpath.example,GCL-0122,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-046,EXCESS_ROLE,AR-4,booking_console,savita.hiremath@ghatpath.example,GCL-0169,"Excess roles: counter_supervisor, report_viewer.",Medium,Remove the extra roles within 5 working days.
+F-047,EXCESS_ROLE,AR-4,booking_console,vrushali.kamat@ghatpath.example,GCL-0193,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-048,EXCESS_ROLE,AR-4,booking_console,shital.gaonkar@ghatpathcoaches.example,GCL-0128,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-049,EXCESS_ROLE,AR-4,booking_console,anil.mane@ghatpathcoaches.example,GCL-0033,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-050,EXCESS_ROLE,AR-4,booking_console,nikhil.more@ghatpathcoaches.example,GCL-0015,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-051,EXCESS_ROLE,AR-4,booking_console,vikas.hegde@ghatpath.example,GCL-0121,"Excess roles: counter_supervisor, report_viewer.",Medium,Remove the extra roles within 5 working days.
+F-052,UNMATCHED_ACCOUNT,AR-6,booking_console,training01@ghatpath.example,,Unmatched account 'training01@ghatpath.example'.,High,Disable within 1 working day unless an owner is found and recorded.
+F-053,EXCESS_ROLE,AR-4,booking_console,ext.tejas.joshi@ghatpath.example,CTR-02,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-054,EXCESS_ROLE,AR-4,booking_console,Aarti.bhosale@ghatpath.example,GCL-0053,"Excess roles: refund_approver, report_viewer.",Medium,Remove the extra roles within 5 working days.
+F-055,EXCESS_ROLE,AR-4,booking_console,anita.kumbhar@ghatpath.example,GCL-0146,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-056,EXCESS_ROLE,AR-4,booking_console,archana.mane@ghatpath.example,GCL-0010,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-057,EXCESS_ROLE,AR-4,booking_console,kavita.chougule@ghatpath.example,GCL-0026,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-058,EXCESS_ROLE,AR-4,booking_console,kedar.chougule@ghatpath.example,GCL-0036,"Excess roles: agent, refund_approver, report_viewer, route_planner.",Medium,Remove the extra roles within 5 working days.
+F-059,EXCESS_ROLE,AR-4,booking_console,prasad.magdum@ghatpath.example,GCL-0123,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-060,EXCESS_ROLE,AR-4,booking_console,rajesh.mane@ghatpathcoaches.example,GCL-0154,"Excess roles: agent, refund_approver, report_viewer.",Medium,Remove the extra roles within 5 working days.
+F-061,EXCESS_ROLE,AR-4,booking_console,ganesh.naik@ghatpath.example,GCL-0013,Excess roles: report_viewer.,Medium,Remove the extra roles within 5 working days.
+F-062,EXCESS_ROLE,AR-4,booking_console,ext.ankita.pujari@ghatpath.example,CTR-03,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-063,EXCESS_ROLE,AR-4,booking_console,smita.kore@ghatpath.example,GCL-0043,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-064,DORMANT,AR-5,booking_console,smita.kore@ghatpath.example,GCL-0043,Dormant account 'smita.kore@ghatpath.example'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-065,EXCESS_ROLE,AR-4,booking_console,komal.pawar@ghatpathcoaches.example,GCL-0027,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-066,EXCESS_ROLE,AR-4,booking_console,omkar.hegde@ghatpath.example,GCL-0065,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-067,EXCESS_ROLE,AR-4,booking_console,ankita.chougule@ghatpath.example,GCL-0209,"Excess roles: agent, counter_supervisor.",Medium,Remove the extra roles within 5 working days.
+F-068,EXCESS_ROLE,AR-4,booking_console,sameer.salunkhe@ghatpath.example,GCL-0124,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-069,EXCESS_ROLE,AR-4,booking_console,ext.vishal.nadaf@ghatpath.example,CTR-01,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-070,EXCESS_ROLE,AR-4,booking_console,umesh.gaikwad@ghatpath.example,GCL-0155,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-071,EXCESS_ROLE,AR-4,booking_console,bhagyashree.pujari@ghatpathcoaches.example,GCL-0069,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-072,EXCESS_ROLE,AR-4,booking_console,sangeeta.pujari@ghatpathcoaches.example,GCL-0199,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-073,EXCESS_ROLE,AR-4,booking_console,komal.chavan@ghatpath.example,GCL-0189,"Excess roles: counter_supervisor, report_viewer.",Medium,Remove the extra roles within 5 working days.
+F-074,EXCESS_ROLE,AR-4,booking_console,rekha.patil@ghatpathcoaches.example,GCL-0164,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-075,EXCESS_ROLE,AR-4,booking_console,mohan.kumbhar@ghatpath.example,GCL-0143,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-076,EXCESS_ROLE,AR-4,booking_console,vishal.gaonkar@ghatpath.example,GCL-0188,"Excess roles: report_viewer, user_admin.",Medium,Remove the extra roles within 5 working days.
+F-077,EXCESS_ROLE,AR-4,booking_console,prakash.mane@ghatpath.example,GCL-0018,"Excess roles: agent, counter_supervisor.",Medium,Remove the extra roles within 5 working days.
+F-078,EXCESS_ROLE,AR-4,booking_console,anita.more@ghatpath.example,GCL-0208,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-079,EXCESS_ROLE,AR-4,booking_console,sarika.kumbhar@ghatpathcoaches.example,GCL-0136,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-080,EXCESS_ROLE,AR-4,booking_console,pooja.shaikh@ghatpath.example,GCL-0103,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-081,EXCESS_ROLE,AR-4,booking_console,ext.smita.hegde@ghatpath.example,CTR-07,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-082,POST_EXIT_ACTIVITY,AR-2,booking_console,ashwini.ghorpade@ghatpath.example,GCL-0138,Login at 2026-11-02 10:12 IST after exit.,Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+F-083,LEAVER_ENABLED,AR-1,booking_console,ashwini.ghorpade@ghatpath.example,GCL-0138,Enabled for leaver GCL-0138.,High,Disable within 1 working day.
+F-084,EXCESS_ROLE,AR-4,booking_console,vishal.kore@ghatpath.example,GCL-0085,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-085,EXCESS_ROLE,AR-4,booking_console,ritesh.mulla@ghatpath.example,GCL-0139,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-086,EXCESS_ROLE,AR-4,booking_console,manisha.mane@ghatpath.example,GCL-0198,"Excess roles: agent, refund_approver, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-087,EXCESS_ROLE,AR-4,booking_console,pranali.deshpande@ghatpath.example,GCL-0161,"Excess roles: agent, counter_supervisor.",Medium,Remove the extra roles within 5 working days.
+F-088,EXCESS_ROLE,AR-4,booking_console,shrinivas.mulla@ghatpath.example,GCL-0039,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-089,EXCESS_ROLE,AR-4,booking_console,tushar.hegde@ghatpathcoaches.example,GCL-0166,"Excess roles: report_viewer, route_planner.",Medium,Remove the extra roles within 5 working days.
+F-090,EXCESS_ROLE,AR-4,booking_console,tejas.nadaf@ghatpath.example,GCL-0041,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-091,EXCESS_ROLE,AR-4,booking_console,prasad.gaikwad@ghatpath.example,GCL-0022,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-092,EXCESS_ROLE,AR-4,booking_console,vinayak.mane@ghatpathcoaches.example,GCL-0131,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-093,EXCESS_ROLE,AR-4,booking_console,sameer.dessai@ghatpath.example,GCL-0040,"Excess roles: agent, counter_supervisor.",Medium,Remove the extra roles within 5 working days.
+F-094,EXCESS_ROLE,AR-4,booking_console,ext.omkar.desai@ghatpath.example,CTR-10,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-095,EXCESS_ROLE,AR-4,booking_console,madhuri.lokhande@ghatpath.example,GCL-0088,"Excess roles: refund_approver, report_viewer.",Medium,Remove the extra roles within 5 working days.
+F-096,EXCESS_ROLE,AR-4,booking_console,anand.hiremath@ghatpathcoaches.example,GCL-0151,Excess roles: agent.,Medium,Remove the extra roles within 5 working days.
+F-097,CONTRACTOR_EXPIRED,AR-3,booking_console,ext.seema.pujari@ghatpath.example,CTR-04,Enabled for expired contractor CTR-04.,High,Disable within 1 working day and tell the sponsor.
+F-098,EXCESS_ROLE,AR-4,booking_console,ROHINI.KULKARNI@GHATPATH.EXAMPLE,GCL-0090,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-099,EXCESS_ROLE,AR-4,booking_console,prakash.magdum@ghatpath.example,GCL-0110,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-100,EXCESS_ROLE,AR-4,booking_console,prasad.mulla@ghatpath.example,GCL-0172,Excess roles: report_viewer.,Medium,Remove the extra roles within 5 working days.
+F-101,EXCESS_ROLE,AR-4,booking_console,aarti.chavan@ghatpath.example,GCL-0176,"Excess roles: agent, refund_initiator.",Medium,Remove the extra roles within 5 working days.
+F-102,DORMANT,AR-5,booking_console,aarti.chavan@ghatpath.example,GCL-0176,Dormant account 'aarti.chavan@ghatpath.example'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-103,EXCESS_ROLE,AR-4,booking_console,komal.salunkhe@ghatpath.example,GCL-0060,"Excess roles: report_viewer, user_admin.",Medium,Remove the extra roles within 5 working days.
+F-104,LEAVER_ENABLED,AR-1,booking_console,nikhil.ghorpade@ghatpath.example,GCL-0028,Enabled for leaver GCL-0028.,High,Disable within 1 working day.
+F-105,UNREGISTERED_SERVICE,AR-7,finance,ACCTSHARED,,Shared finance login prohibited.,Medium,"Register with an owner within 5 working days, or disable. In finance, replace the shared login with named accounts."
+F-106,EXCESS_ROLE,AR-4,finance,GCL0013,GCL-0013,"Excess roles: gl_viewer, payment_approver, payroll_viewer, vendor_master.",Medium,Remove the extra roles within 5 working days.
+F-107,DORMANT,AR-5,finance,GCL0013,GCL-0013,Dormant account 'GCL0013'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-108,EXCESS_ROLE,AR-4,finance,GCL0040,GCL-0040,"Excess roles: ap_clerk, payment_creator.",Medium,Remove the extra roles within 5 working days.
+F-109,DORMANT,AR-5,finance,GCL0040,GCL-0040,Dormant account 'GCL0040'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-110,EXCESS_ROLE,AR-4,finance,GCL0053,GCL-0053,"Excess roles: ap_clerk, payment_creator.",Medium,Remove the extra roles within 5 working days.
+F-111,DORMANT,AR-5,finance,GCL0053,GCL-0053,Dormant account 'GCL0053'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-112,EXCESS_ROLE,AR-4,finance,GCL0076,GCL-0076,Excess roles: gl_viewer.,Medium,Remove the extra roles within 5 working days.
+F-113,DORMANT,AR-5,finance,GCL0076,GCL-0076,Dormant account 'GCL0076'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-114,EXCESS_ROLE,AR-4,finance,GCL0084,GCL-0084,"Excess roles: admin, ap_clerk, gl_viewer, payment_creator.",Medium,Remove the extra roles within 5 working days.
+F-115,DORMANT,AR-5,finance,GCL0084,GCL-0084,Dormant account 'GCL0084'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-116,EXCESS_ROLE,AR-4,finance,GCL0088,GCL-0088,"Excess roles: ap_clerk, payment_creator.",Medium,Remove the extra roles within 5 working days.
+F-117,DORMANT,AR-5,finance,GCL0088,GCL-0088,Dormant account 'GCL0088'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-118,EXCESS_ROLE,AR-4,finance,GCL0093,GCL-0093,"Excess roles: ap_clerk, gl_viewer, payment_approver, payment_creator.",Medium,Remove the extra roles within 5 working days.
+F-119,DORMANT,AR-5,finance,GCL0093,GCL-0093,Dormant account 'GCL0093'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-120,EXCESS_ROLE,AR-4,finance,GCL0102,GCL-0102,"Excess roles: ap_clerk, gl_viewer, payment_creator.",Medium,Remove the extra roles within 5 working days.
+F-121,DORMANT,AR-5,finance,GCL0102,GCL-0102,Dormant account 'GCL0102'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-122,EXCESS_ROLE,AR-4,finance,GCL0175,GCL-0175,Excess roles: payroll_viewer.,Medium,Remove the extra roles within 5 working days.
+F-123,DORMANT,AR-5,finance,GCL0175,GCL-0175,Dormant account 'GCL0175'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-124,LEAVER_ENABLED,AR-1,finance,GCL0182,GCL-0182,Active for leaver GCL-0182.,High,Disable within 1 working day.
+F-125,EXCESS_ROLE,AR-4,finance,GCL0200,GCL-0200,Excess roles: payroll_viewer.,Medium,Remove the extra roles within 5 working days.
+F-126,DORMANT,AR-5,finance,GCL0200,GCL-0200,Dormant account 'GCL0200'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-127,UNMATCHED_ACCOUNT,AR-6,finance,GCL0999,,Unmatched account 'GCL0999'.,High,Disable within 1 working day unless an owner is found and recorded.
+F-128,POST_EXIT_ACTIVITY,AR-2,vpn,aarti.deshpande,GCL-0181,Session at 2026-11-21 22:10 IST after exit.,Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+F-129,LEAVER_ENABLED,AR-1,vpn,aarti.deshpande,GCL-0181,Enabled for leaver GCL-0181.,High,Disable within 1 working day.
+F-130,CONTRACTOR_EXPIRED,AR-3,vpn,ext.kailas.sawant,CTR-12,Enabled for expired contractor CTR-12.,High,Disable within 1 working day and tell the sponsor.
+F-131,LEAVER_ENABLED,AR-1,vpn,harshad.shaikh,GCL-0182,Enabled for leaver GCL-0182.,High,Disable within 1 working day.
+F-132,DORMANT,AR-5,vpn,komal.chavan,GCL-0189,Dormant VPN 'komal.chavan'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-133,LEAVER_ENABLED,AR-1,vpn,madhuri.gavade,GCL-0037,Enabled for leaver GCL-0037.,High,Disable within 1 working day.
+F-134,UNMATCHED_ACCOUNT,AR-6,vpn,r.kulkarni,,Unmatched VPN 'r.kulkarni'.,High,Disable within 1 working day unless an owner is found and recorded.
+F-135,DORMANT,AR-5,vpn,tushar.hegde,GCL-0166,Dormant VPN 'tushar.hegde'.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-136,SOD_CONFLICT,SOD-3,directory,ashwini.jagtap,GCL-0116,Conflicting roles 'refund_initiator' and 'refund_approver'.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-137,SOD_CONFLICT,SOD-4,booking_console+finance,Aarti.bhosale@ghatpath.example; GCL0053,GCL-0053,Conflicting roles 'refund_approver' and 'payment_creator'.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-138,SOD_CONFLICT,SOD-2,directory,ganesh.naik,GCL-0013,Conflicting roles 'vendor_master' and 'payment_approver'.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-139,SOD_CONFLICT,SOD-3,directory,manisha.mane,GCL-0198,Conflicting roles 'refund_initiator' and 'refund_approver'.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-140,SOD_CONFLICT,SOD-4,booking_console+finance,madhuri.lokhande@ghatpath.example; GCL0088,GCL-0088,Conflicting roles 'refund_approver' and 'payment_creator'.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-141,SOD_CONFLICT,SOD-1,directory,rakesh.kamat,GCL-0093,Conflicting roles 'payment_creator' and 'payment_approver'.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
